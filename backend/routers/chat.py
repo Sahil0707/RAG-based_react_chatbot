@@ -11,7 +11,7 @@ import google.generativeai as genai
 router = APIRouter()
 
 # Setup Gemini
-genai.configure(api_key="AIzaSyCcjR6drliEBdtGKTT9w4tO4nVtTI1B1T8")
+genai.configure(api_key="YOUR-GEMINI-API-KEY")
 model = genai.GenerativeModel("gemini-2.0-flash")
 
 def get_db():
